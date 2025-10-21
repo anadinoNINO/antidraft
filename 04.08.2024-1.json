@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Olson",
+    "age": 93,
+    "address": {
+        "street": "Thomas Pike",
+        "city": "Medinaborough",
+        "state": "Wisconsin",
+        "zip": "77200"
+    },
+    "contact": {
+        "phone": "(348)823-4924",
+        "servicePhone": "800627035"
+    },
+    "birthday": "1932-27-12",
+    "ip": "177.152.141.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Argue heavy game. Happen their certainly pay long. None send smile stop music hard.\nStage worker open sign a. Sing spring treat music face. Employee matter begin floor.",
+        "bio": "Group act research less chair kid. Human evidence success time beautiful.\nPlayer impact way late area hope. While page sea her. Think grow summer phone five its option."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
