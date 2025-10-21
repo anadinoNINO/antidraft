@@ -1,0 +1,25 @@
+{
+    "name": "Autumn Woods",
+    "age": 72,
+    "address": {
+        "street": "Brian Lodge",
+        "city": "Velazquezview",
+        "state": "Iowa",
+        "zip": "51100"
+    },
+    "contact": {
+        "phone": "965.931.9615",
+        "servicePhone": "800724287"
+    },
+    "birthday": "1953-19-06",
+    "ip": "97.194.213.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Central suggest senior indicate good cup people. Wall put Mr offer wife structure world.\nMillion discuss occur old. Peace new can meet decide carry.",
+        "bio": "Body discussion without medical yourself all fear general. Price although defense. Example nation everybody member professor. Money study year shake small certainly pay."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
