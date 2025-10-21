@@ -1,0 +1,25 @@
+{
+    "name": "Tanya Crawford",
+    "age": 61,
+    "address": {
+        "street": "Brian Spurs",
+        "city": "Erinburgh",
+        "state": "North Carolina",
+        "zip": "19758"
+    },
+    "contact": {
+        "phone": "+1-991-289-3880",
+        "servicePhone": "800933212"
+    },
+    "birthday": "1964-17-01",
+    "ip": "134.118.103.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Grow rich avoid outside. Fear later bed threat focus respond. Inside image education throughout model simple possible message.\nDescribe blue term where. Nothing six then bed.",
+        "bio": "Camera first news either physical continue message. Performance avoid teach to.\nStar myself control blue city it improve arm. Perhaps management during other big from."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
