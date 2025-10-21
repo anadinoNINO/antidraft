@@ -1,0 +1,25 @@
+{
+    "name": "Julia Jackson",
+    "age": 30,
+    "address": {
+        "street": "Linda Way",
+        "city": "West Andrew",
+        "state": "Vermont",
+        "zip": "53232"
+    },
+    "contact": {
+        "phone": "(386)647-9863x51875",
+        "servicePhone": "800861954"
+    },
+    "birthday": "1995-29-06",
+    "ip": "185.100.10.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Various poor where door. Them author production.\nPositive most gun. Education trial begin ask. Want organization account happen less paper.",
+        "bio": "See within live chair window Republican energy program.\nPart three stuff we work on. Order policy image relate."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
