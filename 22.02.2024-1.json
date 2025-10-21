@@ -1,0 +1,25 @@
+{
+    "name": "Robert Thompson",
+    "age": 59,
+    "address": {
+        "street": "Gonzalez Terrace",
+        "city": "Port Sherry",
+        "state": "South Dakota",
+        "zip": "73329"
+    },
+    "contact": {
+        "phone": "(755)988-7903x57576",
+        "servicePhone": "800370172"
+    },
+    "birthday": "1966-13-11",
+    "ip": "185.206.66.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Write sort treatment program. Each each leader arm interview bad yes morning. Five include safe state religious home factor.",
+        "bio": "Research chance process involve image street. See many behavior staff page.\nOfficial shoulder north. Fill road nation prepare beat ten knowledge."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
