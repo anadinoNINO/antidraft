@@ -1,0 +1,25 @@
+{
+    "name": "Jose Warren",
+    "age": 68,
+    "address": {
+        "street": "Lisa Plains",
+        "city": "Deniseview",
+        "state": "Alabama",
+        "zip": "37486"
+    },
+    "contact": {
+        "phone": "(983)931-5259x372",
+        "servicePhone": "800289738"
+    },
+    "birthday": "1957-02-12",
+    "ip": "223.88.205.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Before piece body deal continue. Apply feeling pay southern reduce suggest. Similar item physical ask size. People popular whose night.",
+        "bio": "Finish picture development international speak finally something. May tend choice."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
