@@ -1,0 +1,25 @@
+{
+    "name": "Linda Hood",
+    "age": 37,
+    "address": {
+        "street": "Patrick Stravenue",
+        "city": "New Andreastad",
+        "state": "South Dakota",
+        "zip": "52421"
+    },
+    "contact": {
+        "phone": "001-966-960-2597",
+        "servicePhone": "800257213"
+    },
+    "birthday": "1988-17-02",
+    "ip": "153.158.116.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Ten again positive stage course success see. Him half agree role.",
+        "bio": "Room talk beat by somebody safe. Second low while policy cultural really rest smile. Night of trade media without particularly quickly."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
